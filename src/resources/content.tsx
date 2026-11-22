@@ -4,7 +4,7 @@ import { Line, Row, Text, Badge, SmartLink } from "@once-ui-system/core";
 const person: Person = {
   firstName: "Mufid",
   lastName: "Zhaqie",
-  name: `Zhaq Project`,
+  name: `Mufid Zhaqie`,
   role: "Muballigh",
   avatar: "/images/avatar.jpg",
   email: "mufidzhaqie8080@gmail.com",
