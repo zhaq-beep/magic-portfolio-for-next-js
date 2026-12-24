@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Column, Flex, Grid, Heading, Icon, Media, Row, SmartLink, Text } from "@once-ui-system/core";
+import { Column, Flex, Grid, Heading, Icon, Media, RevealFx, Row, SmartLink, Text } from "@once-ui-system/core";
 import { getPosts } from "@/utils/utils";
 import styles from "./ProjectsIndex.module.scss";
 
@@ -90,7 +90,7 @@ function ProjectItem({
 
   if (featured) {
     return (
-      <div className={styles.card}>
+      <div className={styles.card} style={{ width: "100%" }}>
         <Flex
           fillWidth
           gap="32"
@@ -105,7 +105,7 @@ function ProjectItem({
   }
 
   return (
-    <div className={styles.card}>
+    <div className={styles.card} style={{ width: "100%" }}>
       <Column fillWidth gap="16">
         {media}
         {text}
@@ -130,15 +130,23 @@ export function ProjectsIndex() {
 
   return (
     <Column fillWidth gap="48" marginBottom="40">
-      <ProjectItem post={featured} featured priority />
+      <RevealFx fillWidth translateY="8">
+        <ProjectItem post={featured} featured priority />
+      </RevealFx>
       {gridItems.length > 0 && (
         <Grid columns="2" s={{ columns: 1 }} gap="40" fillWidth>
           {gridItems.map((post, index) => (
-            <ProjectItem key={post.slug} post={post} priority={index < 2} />
+            <RevealFx key={post.slug} fillWidth translateY="8" delay={0.15 * ((index % 2) + 1)}>
+              <ProjectItem post={post} priority={index < 2} />
+            </RevealFx>
           ))}
         </Grid>
       )}
-      {wideLast && <ProjectItem post={wideLast} featured reverse />}
+      {wideLast && (
+        <RevealFx fillWidth translateY="8" delay={0.3}>
+          <ProjectItem post={wideLast} featured reverse />
+        </RevealFx>
+      )}
     </Column>
   );
 }
