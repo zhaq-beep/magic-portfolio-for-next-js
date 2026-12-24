@@ -32,7 +32,7 @@ function ProjectItem({
         className={styles.image}
         src={images?.[0] ?? ""}
         alt={title}
-        aspectRatio="3 / 2"
+        aspectRatio="original"
         priority={priority}
         sizes={featured ? "(max-width: 960px) 100vw, 700px" : "(max-width: 960px) 100vw, 560px"}
       />
