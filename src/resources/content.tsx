@@ -80,7 +80,7 @@ const home: Home = {
   subline: (
     <>
       Hi, I'm Zhaq, a Muballigh who also works as an Administrator at{" "}
-      <Text as="span" size="xl" weight="strong">J&T Express</Text>. I build simple web tools and
+      <Text as="span" size="xl" weight="strong">J&T Express - DC Bojong Kembar</Text>. I build simple web tools and
       designs that help people, both at work and in my community.
     </>
   ),
