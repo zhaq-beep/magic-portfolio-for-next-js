@@ -79,9 +79,9 @@ const home: Home = {
   },
   subline: (
     <>
-      Hi, I am Zhaq. a Muballigh at one of Majelis Taklim in <Text as="span" size="xl" weight="strong">Depok City</Text>,
-      passionate about creating intuitive user experiences. I enjoy working on <br /> projects that can be
-      beneficial to others.
+      Hi, I'm Zhaq, a Muballigh who also works as an Administrator at{" "}
+      <Text as="span" size="xl" weight="strong">J&T Express</Text>. I build simple web tools and
+      designs that help people, both at work and in my community.
     </>
   ),
 };
