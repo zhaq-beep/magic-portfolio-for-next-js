@@ -194,7 +194,7 @@ const about: About = {
       {
         company: "J&T Express - DC Bojong Kembar, Sukabumi",
         timeframe: "Nov 2026 - Present",
-        role: "Administrator",
+        role: "Admin",
         achievements: [
           <>
             Participating in the daily activities of the implementing unit.
